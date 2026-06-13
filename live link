@@ -1,0 +1,2148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phlossary Phourth Edition — MVRP Indexed</title>
+<style>
+:root{--t1c:#1a5276;--t1bg:#eaf4ff;--t1b:#4a90d9;--t2c:#7d3c00;--t2bg:#fff8ee;--t2b:#e67e22;--t3c:#4a235a;--t3bg:#f9f0ff;--t3b:#8e44ad;--tibg:#fff0f0;--tic:#7b241c;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:Georgia,serif;background:#07070f;color:#dde;line-height:1.75;}
+.hdr{background:linear-gradient(135deg,#07070f,#111133);border-bottom:2px solid #4a90d9;padding:36px 40px 28px;text-align:center;}
+.hdr h1{font-size:2.2em;color:#b8d4f8;letter-spacing:.1em;margin-bottom:6px;}
+.hdr p{color:#778;font-style:italic;}
+.legend{background:#0d0d22;border:1px solid #222244;margin:24px 36px;padding:16px 22px;border-radius:8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+.lt{width:100%;font-size:.78em;color:#556;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px;}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:12px;font-size:.76em;font-weight:bold;letter-spacing:.04em;}
+.b1{background:var(--t1bg);color:var(--t1c);border:1px solid var(--t1b);}
+.b2{background:var(--t2bg);color:var(--t2c);border:1px solid var(--t2b);}
+.b3{background:var(--t3bg);color:var(--t3c);border:1px solid var(--t3b);}
+.bti{background:var(--tibg);color:var(--tic);border:1px solid #c0392b;}
+.bev{background:#efffee;color:#1a5c1a;border:1px solid #27ae60;}
+.bmv{background:#e0ffff;color:#005555;border:1px solid #00aaaa;}
+.tsec{margin:0 36px 44px;}
+.thead{padding:16px 26px;border-radius:8px 8px 0 0;}
+.thead.t1{background:linear-gradient(90deg,#0d3560,#1a5a9e);border-left:5px solid #4a90d9;}
+.thead.t2{background:linear-gradient(90deg,#4a2000,#8b4800);border-left:5px solid #e67e22;}
+.thead.t3{background:linear-gradient(90deg,#2e0060,#5a009e);border-left:5px solid #8e44ad;}
+.thead h2{color:#fff;font-size:1.4em;letter-spacing:.06em;}
+.thead p{color:rgba(255,255,255,.72);font-size:.86em;margin-top:3px;}
+.grid{background:#0c0c1e;border:1px solid #1e1e38;border-top:none;border-radius:0 0 8px 8px;}
+.entry{border-bottom:1px solid #181830;padding:20px 26px;display:grid;grid-template-columns:260px 1fr;gap:22px;}
+.entry:last-child{border-bottom:none;}
+.entry:hover{background:#121228;}
+.ename{font-size:1.08em;font-weight:bold;color:#c8deff;line-height:1.3;margin-bottom:6px;}
+.ename .aka{display:block;font-size:.76em;font-weight:normal;color:#7799bb;font-style:italic;margin-top:2px;}
+.ebadges{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px;}
+.elinks{margin-top:10px;display:flex;flex-direction:column;gap:3px;}
+.elinks a{color:#4488dd;font-size:.78em;text-decoration:none;}
+.elinks a:hover{color:#88bbff;text-decoration:underline;}
+.edef{color:#bcc0d8;font-size:.9em;line-height:1.8;}
+.evis{margin-top:12px;background:#090916;border:1px solid #1e1e38;border-radius:5px;padding:8px;display:inline-block;}
+.tibanner{background:#1a0000;border:1px solid #7b241c;border-radius:4px;padding:5px 10px;margin-top:9px;font-size:.76em;color:#e88;letter-spacing:.05em;}
+.adiv{background:#090916;padding:6px 26px;font-size:.68em;color:#3355aa;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #181830;font-family:monospace;}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <h1>$ — PHLOSSARY PHOURTH EDITION —</h1>
+  <p>MVRP Indexed · Tiered · Alphabetized · Linked · ~155 Entries · Prerelease<br>
+  Written in Evanese · Thank you to everyone so far in my life.</p>
+</div>
+
+<div class="legend">
+  <div class="lt">Legend</div>
+  <span class="badge b1">▲ TIER 1 — Established Foundation</span>
+  <span class="badge b2">◆ TIER 2 — Emerging / Experimental</span>
+  <span class="badge b3">✦ TIER 3 — Speculative / Metaphysical / Evanese</span>
+  <span class="badge bti">🔮 TERRA INCOGNITA — Largely absent from mainstream academia</span>
+  <span class="badge bev">🌿 EVANESE — Personal coined vocabulary</span>
+  <span class="badge bmv">⚡ MVRP ORIGINAL — Coined by/for MVRP project</span>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ TIER 1 ══ -->
+<div class="tsec">
+<div class="thead t1">
+  <h2>▲ TIER 1 — Established Foundation</h2>
+  <p>Peer-reviewed, academically documented. Ground-truth reference layer for MVRP.</p>
+</div>
+<div class="grid">
+
+<div class="adiv">— A —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Alnico Magnet<span class="aka">Al-Ni-Co · Iron, Aluminum, Nickel &amp; Cobalt</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Alnico" target="_blank">↗ Wikipedia: Alnico</a>
+    <a href="https://en.wikipedia.org/wiki/Searl_effect_generator" target="_blank">↗ Searle Motor context</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Perma-magnet of Iron, Aluminum, Nickel &amp; Cobalt. Three forms: Cast (custom), Sintered (cut from larger), Bar (poured). Retains magnetic strength at extreme temperatures — key reason they appear in the Searle Motor. Built-in electric field. 5–17× strength of a standard fridge magnet. Three polarity types: Non-directional, Isotropic &amp; Anisotropic.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Analogism<span class="aka">Quadrant of World Views — 3rd · Philepe</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Analogism_(ontology)" target="_blank">↗ Wikipedia: Analogism</a></div>
+</div>
+<div>
+  <div class="edef">Patternistic recognition of impact of life quality / survival enhancement sets. Metaphorical analogies make for best understanding. Earliest [?] — an example would be "as above so below / as below so above." Considered a more rudimentary worldview from the 1700s (allegedly). Third in the Quadrant of World Views.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Animism<span class="aka">Quadrant of World Views — 1st</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Animism" target="_blank">↗ Wikipedia: Animism</a></div>
+</div>
+<div>
+  <div class="edef">Everything is animate in animalistic way. Each 'thing' in the universe is an embodiment of specific or multiple animal essences. Some traditions hold words in this same view. First of the Quadrant of World Views. Metaphysical take on the soul, with baseline immortal soul.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Antenna Theory<span class="aka">Antennea Theory · Josephson Junction adjacent</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Antenna_(radio)" target="_blank">↗ Wikipedia: Antenna</a>
+    <a href="https://en.wikipedia.org/wiki/Josephson_junction" target="_blank">↗ Josephson Junction</a>
+  </div>
+</div>
+<div>
+  <div class="edef">The whole functionality of the antenna — design, working, and application. Fundamental engineering course covering how to spark-gap a Josephson Junction / pac-man mouth in various forms. Covers near and far fields, radio patterns, arrays, wave propagation, spectrum of transmission, and ionosphere.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Anti-Proton<span class="aka">CERN semi-acknowledged 2024 · inverse photon</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://home.cern/science/physics/antimatter/antiproton" target="_blank">↗ CERN: Antiproton</a>
+    <a href="https://en.wikipedia.org/wiki/Antiproton" target="_blank">↗ Wikipedia: Antiproton</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Now semi-acknowledged by CERN [2024]. The conceptual opposite of photon — each state of the counterpart in photon-to-anti-photon pairing would be matched exactly but to the opposite direction (where backwards or inverse time is the function). In the school of anti-matter / sub-quantum kinetics as well.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Anyons<span class="aka">Non-abelian quasi-particles · 3rd particle type</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Anyon" target="_blank">↗ Wikipedia: Anyon</a>
+    <a href="https://arxiv.org/abs/2104.01180" target="_blank">↗ ArXiv: Anyon observation</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Neither Fermionic nor Bosonic (see 2D) but still interact in 3D at the quantum level. Dismissed originally, but perhaps the 3rd type of particle option. Capable of both fractional and regular charge carrying. Non-abelian system at quantum (condensate or better) wherein end of equation equals a separated particle of isolated Anyons. Clutch of knot theory.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Associahedron<span class="aka">Stasheff Polytope · 2D boundary node structure</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Associahedron" target="_blank">↗ Wikipedia: Associahedron</a></div>
+</div>
+<div>
+  <div class="edef">Implicitly inward-curved 2-D boundary condition where each nodal point connects to a yin-yang of opened and closed positions, and the sum energy / interaction is defined by one subset or rule. Structural transmutation — charging the bulk bound boundary would flip or negate (or boost) whatever was put into the system.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Aubrey-André-Harper Model<span class="aka">AAH Model · topological edge state mapping</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Aubry%E2%80%93Andr%C3%A9_model" target="_blank">↗ Wikipedia: AAH Model</a></div>
+</div>
+<div>
+  <div class="edef">Four-column model of oscillation mapping including an inverse variable (read: negative time) to predict or tune a topological edge state / p-wave. 'Random' jumping from one state to another, tracked in mirror form. Tweak of the lattice — one of four potential formations of edge occurs, original state hops to new position. Topological bandwidth profiling.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Azeotropy<span class="aka">Constant boiling point mixture · unseparable by distillation</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Azeotrope" target="_blank">↗ Wikipedia: Azeotrope</a></div>
+</div>
+<div>
+  <div class="edef">Mixture of two or more liquids wherein the masses or proportion cannot be changed via distilling — but can still be separated. Same vapor-to-liquid ratio at all times, being key factor to define it Azeotropic. Azeotropic plasma might be an example of how to confine a reactive state.</div>
+</div>
+</div>
+
+<div class="adiv">— B —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Back EMF<span class="aka">BEMF · Flyback Voltage · reverse voltage spike</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Counter-electromotive_force" target="_blank">↗ Wikipedia: Counter-EMF</a>
+    <a href="https://en.wikipedia.org/wiki/John_Bedini" target="_blank">↗ Bedini context</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Direct opposite flow of voltage from a running electric system — not waste, if used in conjunction with main EMF field. Directly tied to speed of motor. Inverted time parameter on forward-flowing spikes would theoretically negate the down-draw. Back end of potentials for traditional electrodynamics wherein an energy cycle can be completed without loss or drain on main toroid.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Barkhausen Effect, The<span class="aka">Magnetic → phonon transmutation · Heinrich Barkhausen</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Barkhausen_effect" target="_blank">↗ Wikipedia: Barkhausen Effect</a></div>
+</div>
+<div>
+  <div class="edef">Named for German physicist Heinrich Barkhausen who discovered a sonic perturbance when the field of a ferromagnetic source was charged. Direct magnetic-to-sonic (phonon) transmutation. "Variable of aether (radiant energy) to direct correlation of magnet flux density; magnetic flux messes with spacetime locality — and inverse — flux effects magnetic field." — Sir D</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Basil Ganglia<span class="aka">Basal Ganglia · motor function · third eye adjacent</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Basal_ganglia" target="_blank">↗ Wikipedia: Basal Ganglia</a>
+    <a href="https://en.wikipedia.org/wiki/Pineal_gland" target="_blank">↗ Pineal Gland / Third Eye</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Location in human (and other) brains thought to be connected to motor function. Additionally the third eye is said to be located here — the visual and astral vision focal point. Completely encased in brain matter, yet still functional on regular eye / light-receiving function somehow. Referenced by Sir Dave and numerous others across years of research.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Bifurcation<span class="aka">Splitting node · chaos theory · bifurcation point</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Bifurcation_theory" target="_blank">↗ Wikipedia: Bifurcation Theory</a>
+    <a href="https://en.wikipedia.org/wiki/Chaos_theory" target="_blank">↗ Chaos Theory</a>
+  </div>
+</div>
+<div>
+  <div class="edef">To split one thing into two things. A node or time of said splitting action. Also perhaps applicable on the astral level with regards to density and/or retro-causality, or a split in intuitive or alignment points.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Bifringence<span class="aka">Birefringence · doubly refractive · anisotropic light split</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Birefringence" target="_blank">↗ Wikipedia: Birefringence</a></div>
+</div>
+<div>
+  <div class="edef">Optic realm of light split into two (or more) refractive angles. Dependent on angle, equals various output measurements. Aka bi-focal, doubly refractive, anisotropic. Used with lasers and crystals to create two (or more) even flows of photons for chemical manufacturing, industrial use, information encoding, or circuit printing.</div>
+  <div class="evis">
+    <svg width="190" height="72" viewBox="0 0 190 72">
+      <defs><marker id="a" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0L6,3L0,6Z" fill="#4488dd"/></marker></defs>
+      <line x1="8" y1="36" x2="68" y2="36" stroke="#4488dd" stroke-width="2" marker-end="url(#a)"/>
+      <rect x="68" y="18" width="18" height="36" fill="#1a1a40" stroke="#8e44ad" stroke-width="1.5" rx="2"/>
+      <line x1="86" y1="36" x2="178" y2="18" stroke="#e67e22" stroke-width="1.5" marker-end="url(#a)"/>
+      <line x1="86" y1="36" x2="178" y2="54" stroke="#27ae60" stroke-width="1.5" marker-end="url(#a)"/>
+      <text x="4" y="32" fill="#778" font-size="9">in</text>
+      <text x="152" y="15" fill="#e67e22" font-size="9">ray 1</text>
+      <text x="152" y="64" fill="#27ae60" font-size="9">ray 2</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Bloch Oscillation<span class="aka">FBO · Floquent-Bloch-Oscillation · Floquent subset</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Bloch_oscillation" target="_blank">↗ Wikipedia: Bloch Oscillation</a></div>
+</div>
+<div>
+  <div class="edef">Floquent System subset. Single layer / filter (typically photonic application) wherein repeated / coherent transfer of one-dimensional lattice interconnects and causes reaction / effect in the 3D or adjacent lattice to that of original propagation. Oscillatory effect being key aspect here.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Boltzmann Brain<span class="aka">Cosmological instantaneous consciousness · thought experiment</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Boltzmann_brain" target="_blank">↗ Wikipedia: Boltzmann Brain</a></div>
+</div>
+<div>
+  <div class="edef">Theoretical / thought experiment of cosmological entity or instantaneous intelligence formed from chaos — physical, mathematical, metaphysical — wherein a life, complete with memory, is brought into the now instantaneously. A materialized consciousness derived through transmutation of disorder into aligned being, typically associated with non-local presence or higher informational density.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Brillouin Zone<span class="aka">Reciprocal-space lattice · Bragg-Plane hex network</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Brillouin_zone" target="_blank">↗ Wikipedia: Brillouin Zone</a></div>
+</div>
+<div>
+  <div class="edef">Scattering phenomena mixed with cross-heading of lights produces new layer of onion. Analogous to Fermi liquid crystal in holding area for coherence or ferromagnetic aspect. — Polymath Jenny. Solid-state lattice of infolding reciprocal Bragg-Planes (Yin-Yang triangle formation) overlain with other copies forming a network of nodes — a unique fractal pattern.</div>
+  <div class="evis">
+    <svg width="130" height="120" viewBox="0 0 130 120">
+      <polygon points="65,8 110,34 110,86 65,112 20,86 20,34" fill="none" stroke="#4a90d9" stroke-width="2"/>
+      <polygon points="65,30 88,43 88,78 65,90 42,78 42,43" fill="none" stroke="#8e44ad" stroke-width="1" stroke-dasharray="4,3"/>
+      <circle cx="65" cy="60" r="4" fill="#4a90d9"/>
+      <circle cx="110" cy="60" r="3" fill="#e67e22"/>
+      <circle cx="20" cy="60" r="3" fill="#e67e22"/>
+      <text x="58" y="64" fill="#aac" font-size="8">Γ</text>
+      <text x="112" y="58" fill="#e67e22" font-size="8">K</text>
+      <text x="100" y="33" fill="#8e44ad" font-size="8">M</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="adiv">— C —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Charles A.A. Dellschan<span class="aka">Prussian-American airship watercolorist</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+</div>
+<div>
+  <div class="edef">Artist, Prussian-American, well known in some circles for watercolor paintings of airships of unusual design — allegedly found in a dumpster somewhere in Texas. Describe chambered flying devices and non-typical designs. The gas and various aspects are still to be deciphered, but one or more may be viable blueprints.</div>
+</div>
+</div>
+
+<div class="adiv">— D —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">De Broglie Wavelength<span class="aka">Matter wave · λ = h/p · momentum-linked frequency</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Matter_wave" target="_blank">↗ Wikipedia: De Broglie / Matter Wave</a>
+    <a href="https://en.wikipedia.org/wiki/De_Broglie%E2%80%93Bohm_theory" target="_blank">↗ de Broglie-Bohm Theory</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Matter-based wave frequency associated with individualistic momentum and mass. Formula used to determine which speed a matter (or solid whatever) is fluctuating at. Any particle with momentum has an associated wavelength. Bose-Einstein condensate or better level reaction. Dan Winters cites as 'physical evidence of Planck-tuned recursive implosion' — z-pinch / superforce.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Dicke's Superradiance<span class="aka">Dicke Superradiant Maser · photon fission adjacent</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Superradiance" target="_blank">↗ Wikipedia: Superradiance</a></div>
+</div>
+<div>
+  <div class="edef">Ultra-positioned light-to-energy conversion. Down-kick pulse with timed sync to up-pulse of matched phase, making a boosted original signal. Duality-level atomic (spin 2 or greater) wherein an atom goes from normal state to super-radiant — similar to Ising (ferromagnetic proximity-based system) or phase transition.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Diode Array<span class="aka">Semiconductor geometric lattice · transient voltage stability</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Diode" target="_blank">↗ Wikipedia: Diode</a></div>
+</div>
+<div>
+  <div class="edef">Positioning of semiconductors in geometric alignment to produce transient voltage stability. Applicable across photodiodes, voltage dampening (clamp action), signal reflection, light emanation, photodetectors. The array aspect is key — interconnectivity of each diode makes it behave in ways a single diode would not.</div>
+</div>
+</div>
+
+<div class="adiv">— E —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Einstein Metric Tensor<span class="aka">Trace Reversed Ricci Tensor · bent spacetime physicality</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Metric_tensor_(general_relativity)" target="_blank">↗ Wikipedia: Metric Tensor (GR)</a></div>
+</div>
+<div>
+  <div class="edef">The physicality of what bent space-time (activated Radiant Energy / Superforce) 'is.' Both ends of a wormhole also. Active interferometry in motion. A tickled zitterbewegung. Einstein's stab at why curved space-time would conserve energy and momentum. Believed to be the one Sir Sal refers to as the Einstein Tensor.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Einstein Stress Tensor<span class="aka">Independent GR expression · geometric → matter bridge</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Stress%E2%80%93energy_tensor" target="_blank">↗ Wikipedia: Stress-Energy Tensor</a></div>
+</div>
+<div>
+  <div class="edef">Independent expression in General Relativity. Links normal geometry / geometric calculations to physical conversion to matter. Stand-alone zap factor to stab at gravitational calculations. Stacked onion layer of geometric compression, density conversion being functional component.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Einstein Tensor<span class="aka">Four-part open system · curvature of GR</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Einstein_tensor" target="_blank">↗ Wikipedia: Einstein Tensor</a>
+    <a href="https://en.wikipedia.org/wiki/General_relativity" target="_blank">↗ General Relativity</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Superposition of curved space-time (non-linear locality of position) that allows gravitational components of GR to fit neatly. "Part of four-part open system" — Sir D. Other 3: Stress Energy — Metric Tensor — Open (the left-off part imo). Fundamentally absent: accurate representation of action at a distance. The manifold closest to a Klein bottle / Möbius strip, infinite-pool variety of situations. Way to account for and qualify gravitational effects in math terms / geometric forms.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Einstein-DeHaas Effect<span class="aka">Richardson Effect · angular momentum → mechanical rotation</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Einstein%E2%80%93de_Haas_effect" target="_blank">↗ Wikipedia: Einstein-de Haas Effect</a></div>
+</div>
+<div>
+  <div class="edef">Stored angular momentum potential that gives physical rise to rotation when the magnetic reference point is altered, in a free body. Mechanical spin of magnetic medium due to a change of magnetic fields.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Electron Screening<span class="aka">Charge dampening · lattice phase shifting</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Electric-field_screening" target="_blank">↗ Wikipedia: Electron Screening</a></div>
+</div>
+<div>
+  <div class="edef">Superconductivity, semiconductor, plasma, and electrolyte-specific terminology for dampening of electric charge — functional aspect being non-static / moving charge switches. Lattice-barred strain for phase shifting. Used both to affect structure and to detect early change in atomic state associated downstream with correlated results (pre-result end data / early).</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Enthalpy<span class="aka">Total boundary energy · thermodynamic H</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Enthalpy" target="_blank">↗ Wikipedia: Enthalpy</a></div>
+</div>
+<div>
+  <div class="edef">Term for total energy within a boundary (force?) of heat, resulting in any form of energy as a result of pressure to volumetric mixing. Used in thermodynamics to calculate kinetic energy in pressurized gas, as an example.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Epsilon Zero (ε₀)<span class="aka">Electric Constant · Permittivity of Free Space</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Vacuum_permittivity" target="_blank">↗ Wikipedia: Vacuum Permittivity</a></div>
+</div>
+<div>
+  <div class="edef">{E₀ but e is a backwards 3} — Critical constant for measuring the electric field between two charged particles. Free-space strength stat slot allotment of a given electric field. Also cursive e with zero as subscript. Also first time search engines returned all redacted / blacked-out images.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Ergodicity<span class="aka">Dynamic stochastic system · time-average = space-average</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Ergodicity" target="_blank">↗ Wikipedia: Ergodicity</a></div>
+</div>
+<div>
+  <div class="edef">Function / description of dynamic system of stochastic process where one locality will eventually exist in every position available in a system — or flipped — enough accumulated data gathered at random provides an average of system on the whole. Multi-world idea would line up with this astrally (thicker data bubbles). Would also explain how to track amplification of energy.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Ernst Gravitational Potential<span class="aka">Ernst Potentials · nonlinear 4D↔2D symmetry equations</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://arxiv.org/search/?searchtype=all&query=Ernst+gravitational+potential" target="_blank">↗ ArXiv: Ernst Potentials</a></div>
+</div>
+<div>
+  <div class="edef">Dual equation of self-regulation to seed equation where non-linear symmetries are used to calculate 4D structures at the 2D level. Works across disciplines (GR, Quantum, etc.) according to arxiv.org. Tied to function of Kern Equation, based on symmetry. Used to calculate associated energy of black holes.</div>
+</div>
+</div>
+
+<div class="adiv">— F —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Faraday's Paradox<span class="aka">Homopolar generator anomaly · mass reduction indicator</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Faraday_paradox" target="_blank">↗ Wikipedia: Faraday Paradox</a>
+    <a href="https://en.wikipedia.org/wiki/Lenz%27s_law" target="_blank">↗ Lenz's Law (related)</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Normally modeled EMF flux flipping (re: Lenz's Law) of magnetic polarity made to seemingly paradoxically remain still. Linear experiments involve rotating discs with an isolated bubble in the middle, where outside inertia is sorted from the mass of the inner / stationary part. An indicator of knowledge of negative mass via mass reduction / charge separation outside the academically accepted textbooks.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Ferro-valleytricity<span class="aka">Graphene hex-stack · 2D valleytronic phenomenon 2022–23</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Valleytronics" target="_blank">↗ Wikipedia: Valleytronics</a></div>
+</div>
+<div>
+  <div class="edef">2022–2023 study of graphene carbon hex layers (stacked 5 high) that found, though physically stationary, has very slow self-oscillating atoms creating a rise in effects depending on how you mark the electric, magnetic, or physical structure (or combo chain). Could be used for stable nano data storage. Unique interaction of yin-yang to electro / null field. Typically a 2D phenomenon.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Fine Structure Constant<span class="aka">α ≈ 1/137 · Sommerfeld · dimensionless EM strength</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Fine-structure_constant" target="_blank">↗ Wikipedia: Fine-Structure Constant</a>
+    <a href="https://en.wikipedia.org/wiki/Arnold_Sommerfeld" target="_blank">↗ Arnold Sommerfeld</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Invented by Arnold Sommerfeld — his upgrade to the Bohr Atomic Model based on the fine structure of hydrogen. A universally applied constant: electron in lowest spin orbit of hydrogen atom + speed of light = 1/137. Dimensionless number used to measure strength of electromagnetic force. Argument made that this being prevalent atom in the universe based off odds of life reaching this point.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Fleming Left-Hand Law<span class="aka">Motor rule · X,Y,Z left-hand diagram</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Fleming%27s_left-hand_rule_for_motors" target="_blank">↗ Wikipedia: Fleming's Left-Hand Rule</a></div>
+</div>
+<div>
+  <div class="edef">X,Y,Z diagram on left hand with finger-gun position, middle finger pointed outwards in direction of palm. Thumb = force through a conductor. Index finger = direction of magnetic field. Middle finger / open palm = direction of electric current — all relative to initial force experienced by a conductor.</div>
+  <div class="evis">
+    <svg width="180" height="72" viewBox="0 0 180 72">
+      <text x="8" y="18" fill="#4a90d9" font-size="11" font-weight="bold">Left-Hand Rule</text>
+      <text x="8" y="36" fill="#e67e22" font-size="10">👍 Thumb → Force (F)</text>
+      <text x="8" y="52" fill="#27ae60" font-size="10">☝ Index → B-field direction</text>
+      <text x="8" y="68" fill="#8e44ad" font-size="10">🤙 Middle → Current (I)</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Floquent System<span class="aka">Floquet theory · periodic symmetry rip · laser-crystal</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Floquet_theory" target="_blank">↗ Wikipedia: Floquet Theory</a></div>
+</div>
+<div>
+  <div class="edef">Periodic rip on symmetrical layout. Crystal stimulated with a laser frequency — specifically intensity variance — or as a refractive index of interaction with crystal. Time state of 2-layer atom showing pulsed / non-linear with separated fields in same position (atomic or better granularity). Subsets: Bloch Oscillation, Stark Ladder, Huen Function.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Flux Pinning<span class="aka">Magnetic lock · superconductivity anchor · vibrational recursion</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Flux_pinning" target="_blank">↗ Wikipedia: Flux Pinning</a>
+    <a href="https://www.youtube.com/results?search_query=flux+pinning+demo" target="_blank">↗ Video demos</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Lock via magnetic field overlay (or perhaps sonic pinch, amongst perhaps a few other types) with sustained high capacity charge distribution, without heat gain {cough * cold fusion * energy amp * cough}. Cross ratio on magnetic field penetration depth to material temperature / dispersion to output rate. Magneto — lock of phase — vibrational recursion.</div>
+  <div class="evis">
+    <svg width="200" height="80" viewBox="0 0 200 80">
+      <rect x="10" y="52" width="180" height="22" rx="3" fill="#0d1a3a" stroke="#4a90d9" stroke-width="1.5"/>
+      <text x="72" y="66" fill="#4a90d9" font-size="9">Superconductor</text>
+      <line x1="45" y1="50" x2="45" y2="22" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="100" y1="50" x2="100" y2="10" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <line x1="155" y1="50" x2="155" y2="22" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="3,2"/>
+      <circle cx="45" cy="20" r="5" fill="#e67e22" opacity="0.9"/>
+      <circle cx="100" cy="8" r="5" fill="#e67e22" opacity="0.9"/>
+      <circle cx="155" cy="20" r="5" fill="#e67e22" opacity="0.9"/>
+      <text x="52" y="18" fill="#e67e22" font-size="8">vortex</text>
+      <text x="62" y="40" fill="#8899bb" font-size="8">flux tubes pinned</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Fock-Podolsky<span class="aka">Dirac-Fock-Podolsky · electro-scalar QED · circa 1932</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Quantum_electrodynamics" target="_blank">↗ Wikipedia: QED</a></div>
+</div>
+<div>
+  <div class="edef">Gravito-electric wave (sans magnetic effect) / scalar wave vs aspect of electricity, specifically minus a magnetic element / electro-scalar. Multi-time wave model of electrodynamics / Quantum-Electrodynamics (QED). Circa 1932.</div>
+</div>
+</div>
+
+<div class="adiv">— G —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Geiger Counter<span class="aka">Giger Counter · ionizing radiation detector</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Geiger_counter" target="_blank">↗ Wikipedia: Geiger Counter</a>
+    <a href="https://en.wikipedia.org/wiki/James_Van_Allen" target="_blank">↗ Van Allen / Geiger-Müller tube</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Ionizing radioactive detection unit. A gas in a tube held over an area of interest — if electrons in the tube get excited, they signal the clicking noise. Evidence of Aether beyond ionic wind. Downplayed device. Maybe useful for lab tests. Van Allen's discovery of the Van Allen belt followed on from his work with Geiger-Müller tubes.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Georgonne Point<span class="aka">Gergonne Point · triangle center G_e</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Gergonne_point" target="_blank">↗ Wikipedia: Gergonne Point</a></div>
+</div>
+<div>
+  <div class="edef">Offset yin-yang points within center axis of a triangle. Symmedian offset of centered triangle within original triangle. Mathematically based off triangle center functions — produces slightly right-left dual nodes off center of triangle.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Gibbs-Free Energy<span class="aka">G · thermodynamic spontaneity potential</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Gibbs_free_energy" target="_blank">↗ Wikipedia: Gibbs Free Energy</a></div>
+</div>
+<div>
+  <div class="edef">Thermodynamic fundamental. Triangulation of temperature, entropy, and enthalpy to determine the energy associated with a given process. Typically denoted with a capital G. Named for discoverer Josiah Willard Gibbs.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Godel Universe<span class="aka">Gödel Metric · rotating vortical spacetime cosmology</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/G%C3%B6del_metric" target="_blank">↗ Wikipedia: Gödel Metric</a></div>
+</div>
+<div>
+  <div class="edef">Vorticially perturbed model baseline — combo of 'unknown gradient' (cough — aetheric curvature / space-time gradient) with centrifugal energy and a balanced state of medium that the vortex is twirling in. Funded academic attempt to explain vorticinal and/or spatial-temporal shift around a black hole (and subsequent white hole).</div>
+</div>
+</div>
+
+<div class="adiv">— H —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Halbach Array<span class="aka">Permanent magnet yin-yang layout · one-sided field boost</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Halbach_array" target="_blank">↗ Wikipedia: Halbach Array</a>
+    <a href="https://www.youtube.com/results?search_query=halbach+array+levitation" target="_blank">↗ Levitation demos</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Permanent magnet layout, sort of yin-yang style, where one side amplifies the magnetic field in one direction, then the opposite side cancels that effect to almost zero. The resulting 'wiggle room' is the key active zone. Can be used to float a magnet.</div>
+  <div class="evis">
+    <svg width="200" height="68" viewBox="0 0 200 68">
+      <rect x="5" y="18" width="28" height="32" rx="2" fill="#0d1a3a" stroke="#4a90d9" stroke-width="1.5"/><text x="14" y="38" fill="#4a90d9" font-size="13">↑</text>
+      <rect x="38" y="18" width="28" height="32" rx="2" fill="#2a1200" stroke="#e67e22" stroke-width="1.5"/><text x="47" y="38" fill="#e67e22" font-size="13">→</text>
+      <rect x="71" y="18" width="28" height="32" rx="2" fill="#0d1a3a" stroke="#4a90d9" stroke-width="1.5"/><text x="80" y="38" fill="#4a90d9" font-size="13">↓</text>
+      <rect x="104" y="18" width="28" height="32" rx="2" fill="#2a1200" stroke="#e67e22" stroke-width="1.5"/><text x="113" y="38" fill="#e67e22" font-size="13">←</text>
+      <rect x="137" y="18" width="28" height="32" rx="2" fill="#0d1a3a" stroke="#4a90d9" stroke-width="1.5"/><text x="146" y="38" fill="#4a90d9" font-size="13">↑</text>
+      <text x="48" y="62" fill="#27ae60" font-size="8">↑↑ strong field (bottom)</text>
+      <text x="48" y="13" fill="#555" font-size="8">~ near-zero field (top)</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Hermeneutic Spiral<span class="aka">Fractally overlaid interpretive reading · knowledge stacker</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Hermeneutic_circle" target="_blank">↗ Wikipedia: Hermeneutic Circle</a></div>
+</div>
+<div>
+  <div class="edef">Each reading of a text / perception of information adds to the richness and complexity of said base data (or acts as an informationally dense awareness booster and stacker). A fractally overlaid set of ideals built upon revisits to informational locality, either by group or individual or combo of both. Density-stacked learn curve of gained insight / knowledge.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Hilbert Space<span class="aka">Complete normed vector space · Banach special case</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Hilbert_space" target="_blank">↗ Wikipedia: Hilbert Space</a></div>
+</div>
+<div>
+  <div class="edef">Node / observer-based (read as holographic) string theory term indicating a fractal inlay in whole — same pattern or vibration in each part of string as in its Beta / Decay state. Special case of Banach space (a complete normed vector space) that breaks down on self-referential scale of pulsing. Harmonic substratum of wave whole to individual note (proverbially).</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Huen Function<span class="aka">Heun Function · non-elliptic hypergeometric · Floquent subset</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Heun%27s_method" target="_blank">↗ Wikipedia: Heun's Method</a></div>
+</div>
+<div>
+  <div class="edef">Floquent System subset. Cliff-note version of hypergeometric function at quantum level (condensate or better granularity) of super deep maths. Used in math mainly.</div>
+</div>
+</div>
+
+<div class="adiv">— I —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Inverse Faraday Effect<span class="aka">Reverse Faraday · magneto-optical polarization flip</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Inverse_Faraday_effect" target="_blank">↗ Wikipedia: Inverse Faraday Effect</a></div>
+</div>
+<div>
+  <div class="edef">Flip in refractive magnetic index via light interaction (specifically circularly polarized light). Example: laser hits surface or boundary and is flipped from up-and-down wave to side-to-side wave — the opposite of what should happen at that level. Aka reverse Faraday effect.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Isotope Effect<span class="aka">Isotopic swap → vibrational lattice restructure</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Isotope_effect" target="_blank">↗ Wikipedia: Isotope Effect</a></div>
+</div>
+<div>
+  <div class="edef">Isotopic swap-out leads to vibrational lattice order, spontaneously and/or without interatomic force (traditional temperature reaction). Example: a plant stimulated to grow in a way it has not for thousands of years — qualifying as isotope effect where the regular growing process was diverted to make a restructured / 'new' (older or previous genetic state) lattice from same base material.</div>
+</div>
+</div>
+
+<div class="adiv">— K —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Kerr Metric<span class="aka">Kerr Solution · black hole nonlinear equation</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Kerr_metric" target="_blank">↗ Wikipedia: Kerr Metric</a></div>
+</div>
+<div>
+  <div class="edef">Nonlinear equation of functional area (read 'empty' per Einstein) around a black hole — therefore, deductively, also a white hole but inverse. Uncharged symmetry along the axis forms geometric quasispherical z-pinch on the event horizon. Plot out of yin-yang from black hole to white hole / conservation of negative energy.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Kirlian Photography<span class="aka">Aura-Cam · electrodynamic corona photography</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Kirlian_photography" target="_blank">↗ Wikipedia: Kirlian Photography</a></div>
+</div>
+<div>
+  <div class="edef">High voltage photography. AC source across plate — when charge is applied, can see the corona. Methods where it's used to see the aura have been reported. Electrodynamic photographic method.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Klemperce Rosette<span class="aka">Klemperer Rosette · Lagrangian hex lattice orbital</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Klemperer_rosette" target="_blank">↗ Wikipedia: Klemperer Rosette</a>
+    <a href="https://en.wikipedia.org/wiki/Lagrangian_point" target="_blank">↗ Lagrangian Points</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Implosive and/or centrifugal force and gravitational force meet and 'cancel each other out.' Cross-wave nodal point known as Lagrangian point. These rosettes are hexagonal, arising at specifically the Lagrangian points. The affective grid draws objects to the hex lattice. Recursive pattern of stable orbit to energy exhaustion.</div>
+</div>
+</div>
+
+<div class="adiv">— L —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Lamb Shift<span class="aka">Anomalous hydrogen energy split · QED effect · Willis Lamb</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Lamb_shift" target="_blank">↗ Wikipedia: Lamb Shift</a></div>
+</div>
+<div>
+  <div class="edef">Anomalous snap of dual electrons in hydrogen atom. Named for Willis Lamb. Sneak attack from both theoretical and Dirac equational sides. Evanese map out: there being an inherent crystalline substratum to line up, even for a fraction of a second, to align for higher spin symmetry — morphogenetic resonance, time memory, activated Aether, whatever the stored capacity to the arc.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Laminar Flow / Laminar Regime<span class="aka">Turbulence-free multi-layer fluidic movement</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Laminar_flow" target="_blank">↗ Wikipedia: Laminar Flow</a></div>
+</div>
+<div>
+  <div class="edef">Turbulence-free fluidic movement of 2 fields — internal and external factors aligned so there is no mixing of either part, to the point it looks still. "Correlated to lensing effect and the optical process." — Sir D. Inverse of turbulent flow / chaos (eddies). Applicable to fluid dynamics, optics, data, and sound. Natural smoothing of time-space vs turbulence.</div>
+  <div class="evis">
+    <svg width="190" height="58" viewBox="0 0 190 58">
+      <line x1="8" y1="12" x2="182" y2="12" stroke="#4a90d9" stroke-width="1.5"/>
+      <line x1="8" y1="24" x2="182" y2="24" stroke="#4a90d9" stroke-width="1.5"/>
+      <line x1="8" y1="36" x2="182" y2="36" stroke="#4a90d9" stroke-width="1.5"/>
+      <line x1="8" y1="48" x2="182" y2="48" stroke="#4a90d9" stroke-width="1.5"/>
+      <defs><marker id="arr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0,0L5,2.5L0,5Z" fill="#4a90d9"/></marker></defs>
+      <line x1="140" y1="12" x2="170" y2="12" stroke="#4a90d9" stroke-width="1.5" marker-end="url(#arr)"/>
+      <line x1="140" y1="36" x2="170" y2="36" stroke="#4a90d9" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="55" y="7" fill="#778" font-size="8">parallel layers — no mixing</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Lenz's Law<span class="aka">Counter-EMF · magnetic opposition · Φ law</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Lenz%27s_law" target="_blank">↗ Wikipedia: Lenz's Law</a></div>
+</div>
+<div>
+  <div class="edef">The draw of the A field will auto lock on the B field with opposite direction of flow to the magnetic fluctuations. Mathematical proof of yin-yang. Pointed out in collective electrodynamics as fundamental working flow of flux pinch / Aether valve — specifically in reference to magnetic flux. Named for Heinrich Lenz.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Lienard-Wiechert Retarded Potential<span class="aka">Pre-QFT EM potential · Ning Li utilized</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Li%C3%A9nard%E2%80%93Wiechert_potential" target="_blank">↗ Wikipedia: Liénard–Wiechert</a></div>
+</div>
+<div>
+  <div class="edef">A pre-Quantum Field Theory (QFT) breakdown of EM potential via retarded and advanced charge exchange. Ning Li is said to have utilized this in her work — was what was told by someone personally believed to know and have seen in person.</div>
+</div>
+</div>
+
+<div class="adiv">— M —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Magnetic Amplifier<span class="aka">Mag Amp · WWII EM field control · solid-state high-capacity</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Magnetic_amplifier" target="_blank">↗ Wikipedia: Magnetic Amplifier</a></div>
+</div>
+<div>
+  <div class="edef">WWII tech of electromagnetic field manipulation — used for control of rockets in air. Also inversely used for power amplification. Solid state — high capacity. Used in welding, measurement devices, and nuclear power applications. Bedini was where the importance of this one came into focus.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Markov Chains<span class="aka">Predictive probabilistic model · conditional analytic</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Markov_chain" target="_blank">↗ Wikipedia: Markov Chain</a></div>
+</div>
+<div>
+  <div class="edef">Data-rich environmental predictive model / complex information potential driven analytic system. Used to gather from wide swath of data sources (current conditional / dependent) to gain insight into probable outcomes — events, ideas, biology, economics, socioeconomics — along with other streams of connectivity correlated to each other, predictively.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Maxwell Source Equations<span class="aka">Electromagnetic Wave Theory · 2nd great unification</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Maxwell%27s_equations" target="_blank">↗ Wikipedia: Maxwell's Equations</a>
+    <a href="https://en.wikipedia.org/wiki/Planck_units" target="_blank">↗ Planck Time / Distance</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Named after James Clerk Maxwell. Four equations + a bonus observation. Classical explanation of electromagnetic waveform. Compare to Planck Time (~5.39 × 10⁻⁴⁴ s) and Planck Distance (ℓₚ ≈ 1.616 × 10⁻³⁵ m) to get the shoehorned Aether — smallest acknowledgement of gravity and time measurements. Also known as Electromagnetic Wave Theory of Maxwell. Benchmarked as the second great unification in modern physics.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Mayer Waves<span class="aka">Spontaneous blood pressure oscillations · biofield adjacent</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Mayer_waves" target="_blank">↗ Wikipedia: Mayer Waves</a></div>
+</div>
+<div>
+  <div class="edef">Found in the pressure of blood — tied to fluctuations / oscillations of spontaneous origin in conjunction with sympathetic oscillations (read as biofield pick up). Key Phlossary point: the origin of signal for said oscillation driver is unknown. Microtubule functionality would be the first guess. Technical working of Craneo-Sacred Fluid (believed).</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Metastable State<span class="aka">Metastability · non-lowest thermodynamic energy lock</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Metastability" target="_blank">↗ Wikipedia: Metastability</a>
+    <a href="https://en.wikipedia.org/wiki/Time_crystal" target="_blank">↗ Time Crystals</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Thermodynamic condition of energy or energetic lock bar — specifically not the lowest possible state, which makes for raising baseline information state, energy amp, resonance kick-up. Fractal scale invariance micro to macro. Indifferent for gaseous to quasi-particle states — meaning the bridge in phase collapse / folder of the infolding of states.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Mutual Shadowing<span class="aka">Dark-spot attraction · inverse dual slit</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Double-slit_experiment" target="_blank">↗ Double-Slit context</a></div>
+</div>
+<div>
+  <div class="edef">From experiment with hot (round, white-hot base) box where two dark spots are introduced — the dark spots attract each other and become one via Mutual Shadowing effect, resulting in a single 'shadow' of multiple particles. Inverse dual slit of photon in action — the shadow of the resulting effect has a draw to itself.</div>
+</div>
+</div>
+
+<div class="adiv">— N —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Naturalism<span class="aka">Ontological / Metaphysical / Pure / Philosophical Naturalism · Quadrant 4</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Naturalism_(philosophy)" target="_blank">↗ Wikipedia: Philosophical Naturalism</a></div>
+</div>
+<div>
+  <div class="edef">Closed-loop only based life structure system — zero tolerance for supernatural or superstition; zero woo-woo. Fourth in the Quadrant of World Views. Aka: Ontological Naturalism, Metaphysical Naturalism, Pure Naturalism, Philosophical Naturalism &amp; Anti-super Naturalism — same wheelhouse. Science / funded academia research (after 1950s) is in this category. Rupert Sheldrake and Stuart Hameroff are doing phenomenal research to change that trajectory. — Philepe</div>
+</div>
+</div>
+
+<div class="adiv">— O —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Ohmic Resistance<span class="aka">Counter Electro-Motive Force · Ω · Z-breaker</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Electrical_resistance_and_conductance" target="_blank">↗ Wikipedia: Electrical Resistance</a></div>
+</div>
+<div>
+  <div class="edef">One of the Z-breaker moves — stops the flow of AC potentials in a wave function. Greek omega symbol (upside-down capital U). In a circuit or loop, pushes one volt into flow. Inversely would push negative ohms with negative energy applied. Also called Counter Electro-Motive Force.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Onsager Reciprocal Relations<span class="aka">1968 Nobel Chemistry · time-reversible thermodynamics</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Onsager_reciprocal_relations" target="_blank">↗ Wikipedia: Onsager Relations</a></div>
+</div>
+<div>
+  <div class="edef">Thermodynamic equational flow to force — 1968 Nobel Prize in chemistry. Thermoelectric effect, chemical kinetic effect, and a variety of applications. Time-reversible (Key Function). Mandelbrot set of micro-to-macro flow variant, with max entropy production or hardest gradient as functional mechanism for close-to-equilibrium systems (not in balance / zitterbewegung).</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Ontology<span class="aka">Study of being · belief realm programming</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Ontology" target="_blank">↗ Wikipedia: Ontology</a></div>
+</div>
+<div>
+  <div class="edef">Specific abstract in terms of consciousness agents, natural energy, and interconnectivity of life. Study of the embodiment of being, with an inclusive focus on the ALL. Belief realm / individual or group bubble(s) of programming.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Open Source Intelligence<span class="aka">OSINT · declassified documents · CIA Reading Room</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://www.cia.gov/readingroom/" target="_blank">↗ CIA Reading Room</a>
+    <a href="https://www.theblackvault.com/documentarchive/" target="_blank">↗ The Black Vault</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Open Source (out in the public to find) classified information (non-active classification) / declassified past secured or secret documents. Examples: CIA Reading Room and The Black Vault.</div>
+</div>
+</div>
+
+<div class="adiv">— P —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Parton<span class="aka">Parton Shower · QCD subatomic · Feynman</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Parton_(particle_physics)" target="_blank">↗ Wikipedia: Parton</a>
+    <a href="https://home.cern/science/physics/large-hadron-collider" target="_blank">↗ CERN: LHC</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Feynman-originated subatomic 'theoretical' high-energy particle collision (Parton Shower) within quantum chromodynamics (QCD). Arises from aether, from 2 beams (overlaps with color form — red, blue, green, and purple). The Large Hadron Collider is/has been searching for these.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Periodic Poling<span class="aka">Alternating ferromagnetic pole lattice · over-unity adjacent</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Periodic_poling" target="_blank">↗ Wikipedia: Periodic Poling</a></div>
+</div>
+<div>
+  <div class="edef">Magnetic technique for switching the magnetic position on 2 (or more) rotational magnet wheels so that no loss of charge occurs. Electric or manually switched ferromagnetic system of alternating poles to achieve over unity (infinite gain). Lattice blueprint of magnetic poles to create a specific reaction within bifringent layers — specifically opposing direction flip poles.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Permutohedron<span class="aka">Multi-world positioning bubble · ultra-position map</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Permutohedron" target="_blank">↗ Wikipedia: Permutohedron</a></div>
+</div>
+<div>
+  <div class="edef">Bubble of the totality of potential — or every option on the multi-world chain positioning of the particle (or ultra-position). 'Plus and minus embedded structure exists in 2-D states / simultaneously both.' — Damon Riddle. Used in defining unknown data points within subset, as well as to map what might occur.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Phase Conjugate Compression<span class="aka">Z-pinch entanglement · implosive recursive · Dan Winters</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Phase_conjugation" target="_blank">↗ Wikipedia: Phase Conjugation</a></div>
+</div>
+<div>
+  <div class="edef">Entanglement — but more eloquently and factually on point / scientifically accurate way to say it. To quote Dan Winters: Z-pinch with implosive and shareable out-blast. Recursive and non-destructive being key components.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Pi Spin Glass<span class="aka">Time-Crystal Phase · 180° spin flip · zitterbewegung remainder</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Time_crystal" target="_blank">↗ Wikipedia: Time Crystal</a>
+    <a href="https://arxiv.org/abs/2107.13571" target="_blank">↗ ArXiv: Time Crystal (Google, 2021)</a>
+  </div>
+</div>
+<div>
+  <div class="edef">180° flip in active spin state (effectively zeroing out inertia / time) to leave you with a remainder of zitterbewegung. Quantum state of superposition (sub-gas or plasma or better granularity) where 2 charges equalize each other and a time-exclusive effect emerges or is sustained. Black holes achieve this naturally. Nonlinear model.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Plasmonics<span class="aka">Plasma EH · photonics offshoot · nano-scale EM signaling</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Plasmonics" target="_blank">↗ Wikipedia: Plasmonics</a>
+    <a href="https://en.wikipedia.org/wiki/LIGO" target="_blank">↗ LIGO reference</a>
+  </div>
+</div>
+<div>
+  <div class="edef">'Plasma EH (physics term, not my initials) — currency of cymatics.' — Zed call. Offshoot of photonics, used for nano / Planckian detection tweaking and frequential signaling. Applications in imaging, optical communication, and work with the biofields. New satellite using LIGO / LISA system may be an active example.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Pleochroism<span class="aka">Angle-dependent optical appearance · polar photon tamper</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Pleochroism" target="_blank">↗ Wikipedia: Pleochroism</a></div>
+</div>
+<div>
+  <div class="edef">Observation / optically different appearance when viewed from different angles, material base wise. A polar tamper on photon level / interferometry of light bounce to mess with shape as seen with the naked eye.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Poloidal Flow<span class="aka">Torus geometrically shortest path · zonal spin</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Poloidal%E2%80%93toroidal_decomposition" target="_blank">↗ Wikipedia: Poloidal-Toroidal</a></div>
+</div>
+<div>
+  <div class="edef">Magnetic confinement fusion term for the geometrically shortest path on a torus. Orb-based toroidal flow, or spin-based — with 'zonal' being key word on pathway 'choice.' Möbius twist (angular specific) rip on recursive bend-back. Measurement of magnetism — orb action map of spin into action.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Potential<span class="aka">Voltage · Quantum-Mechanical Potential · pre-condensed consciousness</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Quantum_potential" target="_blank">↗ Wikipedia: Quantum Potential</a>
+    <a href="https://en.wikipedia.org/wiki/De_Broglie%E2%80%93Bohm_theory" target="_blank">↗ de Broglie-Bohm 1952</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Voltage. Pre or uncondensed consciousness before becoming matter — waiting room. Non-classical map out on variations of given equation. Credit to de Broglie-Bohm 1952 and the original incarnation of Quantum-Mechanical Potential. The acting or movement behind the quantum particle.</div>
+</div>
+</div>
+
+<div class="adiv">— Q —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Qualia<span class="aka">Third density essence · bare tactile reality · direct consciousness link</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Qualia" target="_blank">↗ Wikipedia: Qualia</a>
+    <a href="https://en.wikipedia.org/wiki/Hard_problem_of_consciousness" target="_blank">↗ Hard Problem of Consciousness</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Third density essence. Bare tactile reality. Direct link to consciousness. Non-physical recognition of distinct individual sensations or anything emotion or idea based. Examples: how an apple tastes, or the feel of a stream on your leg.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Quantum Walks<span class="aka">Non-random superposition algorithms · walks with apparent memory</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Quantum_walk" target="_blank">↗ Wikipedia: Quantum Walk</a></div>
+</div>
+<div>
+  <div class="edef">Superposition of states of non-random, backwards-traceable algorithms based on measurement of wave collapse (as opposed to classical or random due to being in stochastic state). Suspension of moves determined with algorithmic terms in a non-stochastic (ordered) manner — walks with apparent memory.</div>
+</div>
+</div>
+
+<div class="adiv">— R —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Raman Pump Laser<span class="aka">Raman · longitudinally amped beam · double-bounce effect</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Stimulated_Raman_scattering" target="_blank">↗ Wikipedia: Stimulated Raman Scattering</a></div>
+</div>
+<div>
+  <div class="edef">Normal laser, but with amped (longitudinal) stacked into transparency or another beam to induce a higher-order wave collapse. Acts as wave guide. Seems like the double-bounce effect where you can optimize ridiculous amounts of output for nominal input zap.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Rice-Mele Model<span class="aka">SSH + CDW · 1D electron orbital lattice mapping</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Su%E2%80%93Schrieffer%E2%80%93Heeger_model" target="_blank">↗ Wikipedia: SSH Model</a></div>
+</div>
+<div>
+  <div class="edef">One-dimensional mapping of electron orbital at each site — two sites per cell. Key function: energy jump with nearby cells, and/or symmetric grid / lattice of inversion phase. Two functions of one electron via Su-Schrieffer-Heeger phase (SSH — exclusive to alternating hopping) and the Charge-Density-Wave (CDW — exclusive to alternating energies).</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Right-Hand Rule<span class="aka">3-axis directional reference · finger gun method</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Right-hand_rule" target="_blank">↗ Wikipedia: Right-Hand Rule</a></div>
+</div>
+<div>
+  <div class="edef">Super easy reference for math / physics / Aether work regarding 3-axis / directional flow in 3D space + find the cross point of 2 vectors + establish force direction in flow of current. Make the finger gun (right hand), stick middle finger out perpendicular toward palm. Thumb (upward) = direction of current. Index finger (forward) = direction of wire. Middle finger = direction of magnetic field flow (propagation from center of palm away).</div>
+  <div class="evis">
+    <svg width="190" height="95" viewBox="0 0 190 95">
+      <defs><marker id="rhr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0,0L5,2.5L0,5Z" fill="inherit"/></marker></defs>
+      <line x1="95" y1="55" x2="95" y2="12" stroke="#e67e22" stroke-width="2.5" marker-end="url(#rhr)" style="marker:url(#rhr);"/>
+      <line x1="95" y1="55" x2="168" y2="55" stroke="#27ae60" stroke-width="2.5"/>
+      <line x1="95" y1="55" x2="58" y2="88" stroke="#8e44ad" stroke-width="2.5"/>
+      <circle cx="95" cy="55" r="4" fill="#fff" opacity=".8"/>
+      <text x="98" y="14" fill="#e67e22" font-size="9">I (current) ↑</text>
+      <text x="170" y="58" fill="#27ae60" font-size="9">B →</text>
+      <text x="30" y="92" fill="#8e44ad" font-size="9">F (force)</text>
+      <text x="48" y="10" fill="#778" font-size="8">Right-Hand Rule</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Rydberg State<span class="aka">Ionic orbit measurement · time without a clock</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Rydberg_atom" target="_blank">↗ Wikipedia: Rydberg Atom</a></div>
+</div>
+<div>
+  <div class="edef">Ionic-state based measurement system wherein a molecule (or better) is measured at orbit of ionic states — phase conjugate compression facilitates very high-speed data transfer (and more). Applicable to plasma science and deep-space dusty complex plasmas — perhaps over time-space itself. Measure time without a clock.</div>
+</div>
+</div>
+
+<div class="adiv">— S —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Shearing Phenomena<span class="aka">45° optical plate wave anomaly · time variance tracking</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Shear_interferometry" target="_blank">↗ Wikipedia: Shear Interferometry</a></div>
+</div>
+<div>
+  <div class="edef">Typically via hyper-flat optical plate at a 45-degree angle — a wave anomaly — bouncing between 2 surfaces to show 2 times. Subsequently the variations in wave action from refraction show "the most simple" known method to track time anomaly or variance in wave intensity / length.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Standing Wave<span class="aka">Resonance lock · interference pattern · looks still</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Standing_wave" target="_blank">↗ Wikipedia: Standing Wave</a></div>
+</div>
+<div>
+  <div class="edef">Pre-existing ridge / wave before longitudinal is separated off. Result of interference to the point it looks still. Two or more waves colliding to form an attuned bounce, equaling resonance. Opposite direction is said to be key, but depends on viewpoint / baseline topology. Lock being the kicker.</div>
+  <div class="evis">
+    <svg width="190" height="62" viewBox="0 0 190 62">
+      <path d="M8,31 Q32,6 56,31 Q80,56 104,31 Q128,6 152,31 Q176,56 190,31" fill="none" stroke="#4a90d9" stroke-width="2"/>
+      <line x1="8" y1="31" x2="190" y2="31" stroke="#444" stroke-width="1" stroke-dasharray="3,3"/>
+      <circle cx="8" cy="31" r="4" fill="#e67e22"/><circle cx="104" cy="31" r="4" fill="#e67e22"/><circle cx="190" cy="31" r="4" fill="#e67e22"/>
+      <circle cx="56" cy="6" r="3" fill="#27ae60"/><circle cx="152" cy="56" r="3" fill="#27ae60"/>
+      <text x="2" y="56" fill="#e67e22" font-size="8">node</text>
+      <text x="42" y="18" fill="#27ae60" font-size="8">antinode</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Stark Ladder<span class="aka">DFSL · Dynamic Fractional Stark Ladder · Floquent subset</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Wannier%E2%80%93Stark_ladder" target="_blank">↗ Wikipedia: Wannier-Stark Ladder</a></div>
+</div>
+<div>
+  <div class="edef">Floquent System subset. Matched to Bloch Oscillation — the sort of Pink Floyd prism rainbow / backwards scattering of a laser from dispersed state to order / one beam. Superlattice formed from two lasers allows Bloch-Oscillation to phase lock / create a temporal period of inertia or wiggle room via matched forward to backwards.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Stochastic Resonance<span class="aka">Sonic Aether lock · noise-as-boost · non-linear</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Stochastic_resonance" target="_blank">↗ Wikipedia: Stochastic Resonance</a></div>
+</div>
+<div>
+  <div class="edef">Aetheric lock via sonic induction where the sound or vibratory wave is a boost to the original signal (circuit, neuron, chemical reaction, or others). Also applicable to audio-on-audio signals. Non-linear nature being key function (/ non-equilibrium). Non-linear info exchange found in inorganic systems.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Stochastic Electrodynamics<span class="aka">SED · Lorentz Force with stored potential · developing realm</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Stochastic_electrodynamics" target="_blank">↗ Wikipedia: SED</a></div>
+</div>
+<div>
+  <div class="edef">Normal electrodynamics but with admission of Lorentz Force having a stored potential / activated Aether technically allowed. Hyper edge lord / developing scientific realm.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Stokes Coefficient<span class="aka">Sub-rule of Stokes Law · spherical drag threshold</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Stokes%27_law" target="_blank">↗ Wikipedia: Stokes' Law</a></div>
+</div>
+<div>
+  <div class="edef">Sub-rule of Stokes Law. Force integer for barrier cross on spherical spin to brane locality. Two (fluid) systems where 2nd (fluid) is introduced and proceeds to interact with gravity until threshold velocity is reached — this threshold being from / result of Stokes Coefficient.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Sunyaev-Zeldovich Effect<span class="aka">CMB-based deep space detection</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Sunyaev%E2%80%93Zel%27dovich_effect" target="_blank">↗ Wikipedia: SZ Effect</a></div>
+</div>
+<div>
+  <div class="edef">Detection method using cosmic background radiation (CMB) as a baseline — any subsequent oscillation or distribution identifies various types of action and phenomena in deep space. Examples: thermal effects, kinematic effect, and polarization.</div>
+</div>
+</div>
+
+<div class="adiv">— T —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Thouless Pumping<span class="aka">Topological charge quantization · 1D pumping · Pac-Man teleport</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Thouless_pump" target="_blank">↗ Wikipedia: Thouless Pump</a></div>
+</div>
+<div>
+  <div class="edef">Topological phase from a periodically-driven system. Based on quantization of charge and individual parameter of time being altered — makes what appears to be manifestation. Quantized transport (read: Pac-Man teleport) within a topologically protective bubble. Non-adiabatic being key. Based on one-dimensional insulator.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Totemism<span class="aka">Quadrant of World Views — 2nd · plant + animal phylum · Philepe</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Totemism" target="_blank">↗ Wikipedia: Totemism</a></div>
+</div>
+<div>
+  <div class="edef">Australian and Native American traditions are two immediate examples. Very similar to Animism with the exception of including the plant phylum. More alignment-based — symbiotic relationship or parallel spirit life-force (as opposed to direct embodiment of essence). Also spelled Totamism. Second in the Quadrant of World Views.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Traceless Matrices<span class="aka">Zero-trace lattice · diagonal sum dispute</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Trace_(linear_algebra)" target="_blank">↗ Wikipedia: Matrix Trace</a></div>
+</div>
+<div>
+  <div class="edef">Matrix (lattices) whose trace is allegedly zero (zitterbewegung says otherwise) — where trace of matrix means the sum of its diagonal elements. Specifically the point of discrepancy being the zeroed effect being negligible, which it is not in fact.</div>
+</div>
+</div>
+
+<div class="adiv">— V —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Van Allen, James<span class="aka">Basement magnetosphere discoverer · Geiger-Müller inventor</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/James_Van_Allen" target="_blank">↗ Wikipedia: James Van Allen</a>
+    <a href="https://en.wikipedia.org/wiki/Van_Allen_radiation_belt" target="_blank">↗ Van Allen Radiation Belt</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Basement experimenter who during WWII discovered the radiation ring around the earth, for whom it is named. Home-made magnetospheric precursor / inventor, following on his discovery of the Geiger-Müller tube. Personal inspiration from methodology to end goal — the overall arch is great to know.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Van Der Waals Force<span class="aka">Intermolecular contact bonding · gecko feet</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Van_der_Waals_force" target="_blank">↗ Wikipedia: Van der Waals Force</a></div>
+</div>
+<div>
+  <div class="edef">Comparatively weak attractive force — intermolecular level bonding on contact. Gecko feet being the forefront example: one tiny suction cup would not hold the body, but combined do more than enough 'work' to hold onto glass. Non-reactive in chemical electric bond terms.</div>
+</div>
+</div>
+
+<div class="adiv">— W —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Waveguide<span class="aka">One-way energy valve · RF traffic officer</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Waveguide" target="_blank">↗ Wikipedia: Waveguide</a></div>
+</div>
+<div>
+  <div class="edef">One word. Simply a one-way valve or one-way street for energy direction / wave propagation direction. Square, circle, or dual — either air or dielectric material filled. Traffic officer of RF signal. Examples: ionosphere to Earth's conductivity, or a radio antenna.</div>
+</div>
+</div>
+
+<div class="adiv">— Z —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Zwicky / Non-Baryonic Matter<span class="aka">Dark Matter · fractal cosmological weak force · Fritz Zwicky</span></div>
+  <div class="ebadges"><span class="badge b1">▲ T1</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Fritz_Zwicky" target="_blank">↗ Wikipedia: Fritz Zwicky</a>
+    <a href="https://en.wikipedia.org/wiki/Dark_matter" target="_blank">↗ Wikipedia: Dark Matter</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Scholarly admission of weak force (cough — gravity fluctuations) having a fractal impact on a cosmological scale. Fritz Zwicky first postulated this theory, assigning normal properties of matter to exotic substances (superconductors, dark matter). Superfluid of Aether would be another way of wording it — or infinite lattice of time crystals. Picture of it resembles a Celtic cross with orbs.</div>
+</div>
+</div>
+
+</div><!-- /grid T1 -->
+</div><!-- /tsec T1 -->
+<!-- TIER 2 + TIER 3 FRAGMENT — to be merged into final file -->
+<!-- ═══════════════════════════════════════════════════ TIER 2 ══ -->
+<div class="tsec">
+<div class="thead t2">
+  <h2>◆ TIER 2 — Emerging / Experimental / Fringe-with-Evidence</h2>
+  <p>At the bleeding edge — alternative physics, fringe theories with some observational backing, and MVRP-specific experimental findings.</p>
+</div>
+<div class="grid">
+
+<div class="adiv">— A —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Acoustic Field Pattern<span class="aka">Spatial voltage distribution around vibrating fork</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bmv">⚡ MVRP ORIGINAL</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Spatial voltage distribution around a vibrating tuning fork. Geometry of invisible (acoustic) creating visible (voltage). Directional voltage pattern — orientation-dependent. MVRP Context: Critical test for next experiment (solo fork baseline). Critical for understanding how acoustic geometry maps to electrical output.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No mainstream academic framework for this specific spatial acoustic-to-voltage mapping exists.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Altermagnetism<span class="aka">Third branch of magnetism · 2023 confirmed</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Altermagnetism" target="_blank">↗ Wikipedia: Altermagnetism</a>
+    <a href="https://www.nature.com/articles/s41586-024-07111-x" target="_blank">↗ Nature: Altermagnetism confirmed 2024</a>
+  </div>
+</div>
+<div>
+  <div class="edef">The material that undergoes this process holds a superposition of spins that would only leave an activated magnet that itself isn't magnetization — but rather a field around the material that alters the electric field of whatever you pass above (or below) it. Why it's called Altermagnetism. Preprogrammed ferrimagnetic and ferromagnetic (dipole) action to hover around the zitterbewegung butter spot. 'New' third branch of magnetism and pole-flipping dual state material — pre-magnet &amp; anti-magnet.</div>
+</div>
+</div>
+
+<div class="adiv">— B —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Beam Collimation Anomaly<span class="aka">Laser spot reduction through φ-spaced electrodes in water</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bmv">⚡ MVRP ORIGINAL</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Laser beam spot size reduction when passing through φ-spaced electrodes in water. Optical coherence as manifestation of geometric order. Observed ~30% spot reduction, 5° deflection in laser path. MVRP Context: Secondary validation in optical domain, complements electrical measurements. Physics: laser beam spot size reduction when passing through φ-spaced electrodes in water.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No published literature on φ-ratio electrode geometry producing optical collimation effects in water.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Biocircuit<span class="aka">Internal biological rewiring · DNA / microtubule reprogramming</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Neurofeedback" target="_blank">↗ Neurofeedback (related)</a>
+    <a href="https://en.wikipedia.org/wiki/Neuralink" target="_blank">↗ Neuralink (tech polarity)</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Methodology of internal rewiring where DNA, microtubules, or other natural functions get rewired from base state (or invoked or evolved sub-straight thereof) to perform new — whatever you're aiming for. Both natural and technological paths available. Natural biocircuit rewire example: the Thera-phi treatment or simply sitting by the ocean to meditate. Tech biocircuit example: Neuralink or even a heart stent.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The intentional direction of microtubule / DNA rewiring via vibrational or geometric methods is not mainstream academic territory.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Boundary Layer Modulation<span class="aka">Electrode edge zone · directional coupling over isotropic field</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bmv">⚡ MVRP ORIGINAL</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Spatial region near electrode where geometric effects concentrate. Edges / boundaries as sites of transformation. Orientation-dependent voltage pickup suggests directional coupling rather than isotropic field. MVRP Context: Hypothesis explaining why fork opening direction matters in experiments. Tier 2–3 (observed effect, mechanism speculative).</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No published framework for geometric orientation-dependent boundary coupling in this configuration.</div>
+</div>
+</div>
+
+<div class="adiv">— C —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Causal Seed Moment<span class="aka">Bifurcation point of any given potential · Aether save point</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Point of Activation or Diversion (Bifurcation point) of any given potential. Turok mode expansion (see donut) on any isogurvature (z-freq) or curved spacetime, gives rise to tickle effect — to use Sir Bearden's term (RIP). Reversed gravity in nature / cosmos via isotope to anisotropic for butter zone. Small perturbations that equate to a larger save point in the Aether.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — This framing of bifurcation as an Aetheric 'save point' has no mainstream academic equivalent.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Coherent Longitudinal Interferometry<span class="aka">Bearden · controlled amplitude cross-signal · two-beam merge</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Tom_Bearden" target="_blank">↗ Wikipedia: Tom Bearden</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Controlled amplitudinal cross signal (not scalar, but vert wave — could have this one backwards also). Use of 2 beams to merge on an area and create either an endothermic or exothermic event. More beams would still work. Would guess MH370 was a real world trial of this in action. Non-disclosed tech as far as tracked on public end. Bearden was the coin-master of this term.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Bearden's framing of longitudinal EM weaponry / weather control has no peer-reviewed validation.</div>
+</div>
+</div>
+
+<div class="adiv">— E —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Ebner Effect<span class="aka">Electro-manipulation of dormant cell memory · Dr Guido Ebner</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Electro manipulation of dormant cell memory. Experimental research named for discoverer Dr Guido Ebner (w/ Heinz Schurch) in which a variety of fauna and fruit were not only enhanced but restored to a time / memory before genetic tampering — in high voltage &amp; low to nil flow or frequency stimulation of seed, with numerous repeated experiments. See also: Linguistic Wave Genetics; Morphogenetic Resonance. Personally believe the same idea or node is behind all of them.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Ebner's experiments have not been replicated in mainstream academic literature and are largely unacknowledged.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Einstein-Cartan-Evans Theory<span class="aka">Wave Theory · T.O.E. swing · shot down 2008</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Swing at a Theory of Everything by the aforementioned gentlemen, allegedly shot down in 2008. Electromagnetism bridge to quantum mechanics. Dirac-like functionality of wormhole as example. More complete electrodynamics (in the opinion of some trusted sources).</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Formally rejected from mainstream physics — considered by some fringe researchers as suppressed rather than disproved.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Electroacoustic Coupling<span class="aka">Acoustic → electric transduction · 528 Hz YOUR PRIMARY DISCOVERY</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bmv">⚡ MVRP ORIGINAL</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Piezoelectricity" target="_blank">↗ Piezoelectricity (related)</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Bidirectional conversion between acoustic and electric energy. Cross-domain resonance as universal principle. 528 Hz fork generates voltage without battery connection — suggesting direct acoustic → electric transduction. MVRP Context: YOUR PRIMARY DISCOVERY! Jan 11 finding — needs replication. Physics: bidirectional conversion between acoustic and electric energy.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — While piezoelectricity is established, the specific φ-geometry acoustic-electric coupling in this MVRP configuration is original and uncharted.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Electronic Phase Conjugation<span class="aka">Electron Phase Conjugation · proposed nonlinear flow-ease</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">'Proposed' nonlinear method for flow ease or dampened inertia — for example but not limited to fiber cables. Read: dissipative reduction factor or self-modulation on wave guide of given medium. Also would work in detection — pre-wave would register at this level on a ZPE kick of any sort. The ultra-subtle wave disturbance would be picked up by the charge collapse of the stable reading if there was longitudinal interferometry happening.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — 'Proposed' in the literature — limited experimental backing, particularly in the ZPE / longitudinal EM framing used here.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Energy Wave Theory (EWT)<span class="aka">Wave Energy Theory · WET · localized vacuum node grand unified</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://energywavetheory.com" target="_blank">↗ EWT site</a></div>
+</div>
+<div>
+  <div class="edef">Grand unified theory wherein no exotic symmetry or bonus dimensions are needed — instead localized vacuum nodes form waves and every force is a subsequent downstream effect of such waves. Uses current paradigm modeling and asserts there is no such thing as nothingness. Light as a wave (particle theory = light as stream from source). Would apply across all wave types.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — An alternative framework with no peer-reviewed adoption in mainstream physics.</div>
+</div>
+</div>
+
+<div class="adiv">— G —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Gaser / Gravity Laser<span class="aka">[*] Graser · Glaser · graviton manipulation · coherent gravity</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">High voltage non-equilibrium plasma excitation to produce coherent gravitational effect, or gravitons / direct graviton manipulation. Was told by a personally trusted source that a regular laser can be modified to change the mass of an object / whatever you want — amplification of local field being the special move specific here.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Graviton coherence (a 'gravity laser') has no experimental validation in mainstream physics.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Geodynamic Energy<span class="aka">Geometry-based energy harvesting · Stonehenge · Great Pyramid</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Non-traditional geometry / alignment-based energy harvesting / ideology / device, wherein solid-state alignment with geolocation-aware placement provides a flow of energy, or harmonic balance or Aether, or healing. Stonehenge would be one example, the Great Pyramid another, Voltzstik yet another maybe.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No mainstream academic literature validates geolocation-dependent energy harvesting via sacred geometry alignment.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Gnomic Geometric Time Perception<span class="aka">Sacred geometry = time · partially metaphysical spacetime</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Time and space are not separate — however each is its own construct, yet partially physical and partially metaphysical at the same time. Additionally: sacred geometry, or specific shapes, work the same as time itself and can be utilized for energy work beyond the current paradigm of teachings.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — This specific framing of sacred geometry as functionally equivalent to time has no peer-reviewed equivalent.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Gravito-Photon<span class="aka">Gravity-coupled photon · excited Aether + photonic vector</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">A photonic particle with activated or additional gravity (or) excited Aether coupled with photonic energy (with specified vector or time direction) that has an effect either inversely or extroverted on gravity / gravitational field localized to photon. Self-sustained gravity-sucking and spitting particle of light.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Gravity-coupled photon as a distinct particle class has no place in the Standard Model.</div>
+</div>
+</div>
+
+<div class="adiv">— H —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Heigle Dielectric<span class="aka">Possibly misspelled · AI / misaligned consciousness backstop</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Thought came up that it could be used for backstop against AI, or machine awareness, or misaligned conscious agents. Think was mentioned on a zoom call and went to look up with no results. Could also be misspelled for sure.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No verifiable academic or technical reference found. Possibly a novel concept or misheard term awaiting clarification.</div>
+</div>
+</div>
+
+<div class="adiv">— I —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Inclusive Economic Infrastructure<span class="aka">Spiritual + scientific capacity integration · bifurcation driver</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span></div>
+</div>
+<div>
+  <div class="edef">Specifically in reference to functionality of all individuals, both of a spiritual and scientific capacity. Maybe not an attainable utopia fantasy — same time perhaps the driving force for bifurcation of aetheric solutions. [Read: tech-assist with nature as focus, with the other path being tech-focused with nature help as a byproduct.]</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Infinite-Gain Loop<span class="aka">Open non-feedback loop · non-loss energy system</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Open system without the feedback where the input voltage is carried across loop, loses no energy &amp; additionally gains more momentum or increases energy of signal in loop. Non-loss system being key component. Adjacent to over-unity / free energy concepts.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — An energy loop that gains without input violates thermodynamic law as currently understood — absent from mainstream experimental validation.</div>
+</div>
+</div>
+
+<div class="adiv">— K —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Kowsky-Frost Crystal<span class="aka">Quartz capacitor · negative energy · weight reduction via electric</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Quartz with faceted edges and dual match-terminated ends (lil pyramids on the ends) — allegedly achieved weight reduction (non-linear mass displacement). Parallel-sided quartz with 2 electric plates (above and beneath / indication of second set of waves in 4-wave necessity) positioned to make the quartz the capacitor to negative energy / induce electrodynamic fluctuations around the crystal — negating space-time, reducing weight, healing resonance, electric output... dependent on how you tune it.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The Kowsky-Frost experiments (1920s) have never been independently replicated or accepted.</div>
+</div>
+</div>
+
+<div class="adiv">— L —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Livingry<span class="aka">Buckminster Fuller · antonym of weaponry</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Buckminster_Fuller" target="_blank">↗ Wikipedia: Buckminster Fuller</a></div>
+</div>
+<div>
+  <div class="edef">Buckminster Fuller term / coined. The antonym of weaponry. To take something of non-passive path and make it of use to the all, nondestructively. Shareable tech for the overall embetterment of earth and her people. Either biological or technological conversion of hate to love or likewise contextual wavelength.</div>
+</div>
+</div>
+
+<div class="adiv">— M —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Magnetic Rubber<span class="aka">Circa 1990s · Howard Johnson train device · Bedini reference</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Circa 1990s — Bedini giving a rundown of Howard Johnson train device, said the tires were magnetic rubber (? what that is — maybe sprinkles of magnet in the base rubber? maybe hyper iron-rich rubber they magnetize? maybe something else entirely). Available in mats but Howard Johnson had a proprietary recipe for his own models.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Howard Johnson's magnetic rubber compound is undocumented in mainstream materials science.</div>
+</div>
+</div>
+
+<div class="adiv">— N —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Negative Resonance<span class="aka">+!+ Tom Bearden · absorption of medium · self-regulated divergent flow</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Tom_Bearden" target="_blank">↗ Wikipedia: Tom Bearden</a></div>
+</div>
+<div>
+  <div class="edef">Tom Bearden (RIP). Absorption of the medium, optical physics field — 1967 (eso). Non-static charge on conductive or dielectric medium = ability to self-regulate / divergent energy flow. The idea (via Bedini / Bearden synopsis): wrangle the back EMF to ideally flip the bleed (phase match for 'cancellation') so it works in your favor — i.e., charge vs. drain on 2nd battery chain.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Bearden's negative resonance framing has no peer-reviewed validation and is considered fringe within mainstream physics.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Non-Linear Hidden Symmetry<span class="aka">Inertial stacked equations · ultra-lattice superstructure</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Inertial-based stacked equations / harmonic vibrational state resulting in formulation of super-symmetries (or Ultra-Lattices) in an unexpected / non-traditional approach. Seemingly able to operate with function of reaction preceding effect in a time-dilation framework of nested implosion, resulting in typically unobserved patterning. Mapping able without harmonic tune / on spin rate alone.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — This specific framing of pre-effect reaction and ultra-lattice superstructure has no equivalent in mainstream literature.</div>
+</div>
+</div>
+
+<div class="adiv">— P —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Paramagnetic Towers<span class="aka">Power Towers · Irish Road Towers · basalt energy grid · Middle Ages</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Structure designed around utilization of localized energy grid — allegedly as early as the Middle Ages — made from basalt. Made to alternate direction of flow so as to boost (naturally being key aspect). Opposite of diamagnetic. Unpaired electrons attracted to magnetic fields of the towers. The unpaired atomic reaction of paramagnetic material overrides diamagnetic flow.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The interpretation of Irish round towers as paramagnetic energy amplifiers (Philip Callahan) has no mainstream academic acceptance.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Planck'z Law<span class="aka">"Science progresses one funeral at a time" · institutional inertia</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Planck%27s_principle" target="_blank">↗ Wikipedia: Planck's Principle</a></div>
+</div>
+<div>
+  <div class="edef">Science progresses one funeral at a time. The stick-in-the-mud know-it-alls aren't kosher to the laurels they've been sitting on / made a living off of — turn out to be wrong or missing info. Funded academic / established textbook loop of infinity without progress until those in power pass on and new moves can be made.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Proto-Pan-Psychism / Pan-Proto-Psychism<span class="aka">Yin-yang of conscious universe · coherence sawtooth</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Panpsychism" target="_blank">↗ Wikipedia: Panpsychism</a>
+    <a href="https://en.wikipedia.org/wiki/Panprotopsychism" target="_blank">↗ Pan-proto-psychism</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Yin-yang of conscious universe switching between sawtooth positions of coherence. The ground on which reality stands. If our lungs were the proverbial 'thought or conscious actor,' then the air we breathe would be analogous to Proto-Pan-Psychism.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — While panpsychism has some academic coverage (Chalmers), this specific sawtooth-coherence framing is original and unexplored.</div>
+</div>
+</div>
+
+<div class="adiv">— R —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Retro-causality<span class="aka">Lattice effect on now · time-crystal ultraposition · microtubules</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Retrocausality" target="_blank">↗ Wikipedia: Retrocausality</a>
+    <a href="https://en.wikipedia.org/wiki/Aharonov%E2%80%93Bohm_effect" target="_blank">↗ Aharonov-Bohm (related)</a>
+  </div>
+</div>
+<div>
+  <div class="edef">'Lattice' effect is/has direct impact on 'now' events. If all 'time' as we perceive it is in fact nonlinear, then we would — as both scalar / time-crystal ultraposition inhabitors (and reverse simultaneously) — be able to send ourselves information, or events, or feelings backwards in time. Microtubules have recently been studied and found to be using this process. Time-space phenomenon of pre / always-existing condition of flow. Time displacement reaction.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — While quantum retrocausality has fringe academic coverage, the microtubule + time-crystal + self-signaling framing is largely unexplored.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Rodin Coil<span class="aka">Fibonacci-based interwoven torus coil · Marko Rodin</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Marko_Rodin" target="_blank">↗ Wikipedia: Marko Rodin</a>
+  </div>
+</div>
+<div>
+  <div class="edef">Fibonacci-based interwoven coil that makes an incursive fluctuation said to boost the strength of magnetic fields. Made originally by artist Marko Rodin. Functional as base layer or as addition to a separate function (see: donuts are everywhere). Believed useful for flux pin visualization as well as actual energy flow enhancement, despite getting somewhat of a bad wrap overall. '2-way / dual directional toroidal wrap for vectoring longitudinal waves from standing waves.' — Sir D</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The Rodin coil's claimed electromagnetic properties have not been validated in peer-reviewed literature.</div>
+  <div class="evis">
+    <svg width="120" height="120" viewBox="0 0 120 120">
+      <ellipse cx="60" cy="60" rx="50" ry="20" fill="none" stroke="#8e44ad" stroke-width="1.5"/>
+      <ellipse cx="60" cy="60" rx="20" ry="50" fill="none" stroke="#4a90d9" stroke-width="1.5"/>
+      <circle cx="60" cy="60" r="8" fill="#0d0d22" stroke="#e67e22" stroke-width="1.5"/>
+      <path d="M35,60 Q60,40 85,60 Q60,80 35,60" fill="none" stroke="#e67e22" stroke-width="1" stroke-dasharray="3,2"/>
+      <text x="44" y="118" fill="#778" font-size="8">Rodin Torus</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<div class="adiv">— S —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Scalar Resonance<span class="aka">Electrogravitational resonance · Bearden · non-EM curved lock</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Tom_Bearden" target="_blank">↗ Wikipedia: Tom Bearden</a></div>
+</div>
+<div>
+  <div class="edef">The non-electromagnetic curved locking in with (via scalar wave match on magnitude and aim / propagation of standing wave) — compressing locality of space-time to induce an oscillation coherent wave. Can be caused by electricity, but activation itself is not electric in nature when isolated. Glue ball of scalar to linear meat-space. Structured wave to antiwar overlay. Bearden also refers to it as electrogravitational resonance. Directly related to mass / mass reduction / manipulation.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Scalar waves as defined by Bearden are not recognized in mainstream electromagnetic theory.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Scopaesthesia<span class="aka">Psychic Staring Effect · Sir Rupert Sheldrake · two-way data flow</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Scopaesthesia" target="_blank">↗ Wikipedia: Scopaesthesia</a>
+    <a href="https://www.sheldrake.org" target="_blank">↗ Rupert Sheldrake's site</a>
+  </div>
+</div>
+<div>
+  <div class="edef">The direction sense of visual intensity. Two-way street of data flow wherein a subject is able to pick up that they are being observed — as though the mind can pick up the physical act of being observed, usually including from which direction. Scientific term for the awareness of feeling someone watching you. Note: reached out to Sir Rupert Sheldrake with an experiment idea regarding this — got past initial screening but haven't heard back since.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Sheldrake's research on this has been published but remains firmly outside mainstream academic acceptance.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Self-Targeting Scalar<span class="aka">Self-organizing plasma / particles · locked interferometry</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">An example of given observable this has been said to be observed around black holes in cloud form, resulting in a repeatably observable occurrence of gravitational fluctuations. Seemingly self-organizing particles or clouds (plasma and above condensate / time-crystal granular level and denser) set to perform pre-ordained tasks or accomplish / establish fractal nodes. Sir D: 'Function of Scalar Wave' / 'locked interferometry.'</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Self-organizing scalar wave functions in this specific framing have no mainstream scientific backing.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Singularity-ism<span class="aka">Tech-over-mind loop · singularity-as-inevitable mindset</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span></div>
+</div>
+<div>
+  <div class="edef">Human mindset of self-pressing loop (based off tech &gt; mind) that the singularity (of artificially induced knowledge curve / information coherence based outside human willpower) is unavoidable and/or imminent. One side of materialist coin, with sprinkles of more faith in computers than that of the collective human intention (and separate outside option of team-up and/or shared control).</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Source Charge Problem<span class="aka">Tom Bearden · EM field energy from nothing? · Aether as medium</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Tom_Bearden" target="_blank">↗ Wikipedia: Tom Bearden</a></div>
+</div>
+<div>
+  <div class="edef">Tom Bearden: Either fields and their potentials are suddenly there / the charge freely and continuously creates observable EM field energy out of nothing at all — OR else there must be a corresponding input of energy to charge from its active environment, but in non-observable (virtual state) form. Aether as a medium — or its magic.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Bearden's framing of the source charge problem as evidence for Aether input has no mainstream acceptance.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Synergy Index<span class="aka">SI = Effect_combined / (Effect_A + Effect_B) · emergence metric</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bmv">⚡ MVRP ORIGINAL</span></div>
+</div>
+<div>
+  <div class="edef">Ratio of combined effect to sum of individual effects: SI = Effect_combined / (Effect_A + Effect_B). Philosophy: quantifying emergence (whole &gt; sum of parts). In MVRP, φ+acoustic yields 3.5× voltage vs. baseline, exceeding either φ alone or acoustic alone. MVRP Context: Primary metric for measuring geometric-acoustic coupling. Measured, replicable.</div>
+</div>
+</div>
+
+<div class="adiv">— T —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Temporal Asymmetry Ratio<span class="aka">R = τ_build / τ_decay · coherence persistence metric</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bmv">⚡ MVRP ORIGINAL</span></div>
+</div>
+<div>
+  <div class="edef">Ratio of voltage build time to decay time (R = τ_build / τ_decay). Tests Pais prediction that advanced systems show temporal asymmetry (R &gt; 1.5 for coherent states). Preliminary MVRP data shows R ≈ 0.75 (contradicts prediction) — but resolution limited (10s intervals, need 1s logging). Secondary validation metric, measurement in progress.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Testlaporesis<span class="aka">Self-assembled long-distance coherence · self-aware plasma</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Self-assembled (subtext over very long distance) long-distance self-coherence. Edge-lord methodology that self-aware plasma consciousness would use to become linear in a given timespace. Self-assembly being key factor.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Original Evanese / MVRP-adjacent coined concept with no mainstream academic equivalent.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Third Strand (DNA)<span class="aka">|^^^| · Tungsten, copper, gold · 3rd → 12-strand activation</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Word on the street is Tungsten, copper, and gold. Source was told he can speak freely. Third strand is comprised of this when activated — with whatever method you choose to activate. Furthermore believe it can bump up to a 12-strand (but not to digress). This combo of elements has very interesting cross-crystallization. Found an article on ResearchGate about nuclear brazing where gold was the bonding agent — specifically Eutectic Gold (which wiki says is fiction). Higher melt temp, increased conductivity / denser info relay before melt.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Third DNA strand activation via metals / frequency is not recognized in mainstream genetics or molecular biology.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Time Displacement Meter<span class="aka">Relative spin to non-local positioning detector · dead end on web</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Used to measure relative spin to non-local positioning — very subtle fluctuations are said to be detected. Total dead end on web look up. Word on the street is we got this locked.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No mainstream instrument by this description exists in published scientific literature.</div>
+</div>
+</div>
+
+<div class="adiv">— U —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Universal Resonance Node<span class="aka">Save spot in linear spacetime · blueprint drop point · Sheldrake adjacent</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">A save spot in linear spacetime — now being the access level — vital data point (energy spike or ah-ha or better), frequency reset or drop spot for blueprints, downloads, or alignment keys. Could be either natural, outside spacetime, manmade, or machined, along with methods to cross-pollinate any of the aforementioned. Note: reached out to Sir Rupert Sheldrake about this. Additionally, noble gasses may help add some viscosity to the proverbial astral ripple / boost line on out-of-body signal (pump wave variance being the idea).</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No mainstream academic framework for time-indexed 'save points' in spacetime exists.</div>
+</div>
+</div>
+
+<div class="adiv">— V —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Vacuum Triode Amplifier<span class="aka">Floyd Sweet Space Quanta Magnifier · ferrite + coil + vacuum</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Aka Floyd Sweet Space Quanta Magnifier. Looks like: massive ferrite magnet flux [+] center coil connected to outer coil via signal diode [+] encased in vacuum chamber. Guess is pinning down current on huge gain on input current / energy amplifier. Possible weight loss as well as cold temps when properly tuned for efficiency / longer run time. Perhaps pepper on or into the TT Brown Effect to get autonomous / self-sustaining travel in the vacuum as an actual application.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Floyd Sweet's SQM claims have never been independently replicated or verified.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Victor Schauberger<span class="aka">1885–1958 · water vortex inventor · forced WWII collaborator · naturalist</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks">
+    <a href="https://en.wikipedia.org/wiki/Viktor_Schauberger" target="_blank">↗ Wikipedia: Viktor Schauberger</a>
+  </div>
+</div>
+<div>
+  <div class="edef">1885–1958. Inventor — both Sir Sal and Dan Winters reference him a lot. Austrian citizen and German war effort forced collaborator against his will. Naturalist. Applied concept inventor attributed with water vortex / dual pinecone charge collapse and inverse effect of levitation / and mass reduction.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Schauberger's levitation and implosion-based propulsion claims remain outside mainstream scientific validation.</div>
+</div>
+</div>
+
+<div class="adiv">— Φ —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">φ-Spacing (Phi-Spacing)<span class="aka">Electrode ratio 1.618:1 · golden ratio geometry</span></div>
+  <div class="ebadges"><span class="badge b2">◆ T2</span><span class="badge bmv">⚡ MVRP ORIGINAL</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Electrode separation ratio of 1.618:1 (golden ratio φ ≈ 1.618). Philosophy: testing whether fundamental geometric harmony influences physical systems. Phenomena: observed voltage persistence enhancement when electrodes positioned at φ-ratio distances. MVRP Context: Core geometric variable in framework, contrasted against baseline (random spacing) and integer ratios. Testable hypothesis, preliminary data supportive.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The specific use of φ-ratio electrode spacing to produce persistent voltage effects has no mainstream experimental literature.</div>
+</div>
+</div>
+
+</div><!-- /grid T2 -->
+</div><!-- /tsec T2 -->
+
+<!-- ═══════════════════════════════════════════════════ TIER 3 ══ -->
+<div class="tsec">
+<div class="thead t3">
+  <h2>✦ TIER 3 — Speculative / Metaphysical / Evanese</h2>
+  <p>Beyond the current map — personal theories, consciousness-based frameworks, esoteric traditions, and coined personal vocabulary.</p>
+</div>
+<div class="grid">
+
+<div class="adiv">— 7 —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">7th Density<span class="aka">Highest consciousness density · omni-self · source connectivity</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Of the 7-density model of consciousness, the highest most pure connectivity to source / all objective awareness / omni-self level. Alternatively: another angle would be 3 physical density, 3 density of time, and an observer density. Could be interpreted as the realm of the mystic 7, or the density in which the eternal 7 resides.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The multi-density consciousness model has no peer-reviewed scientific framework.</div>
+</div>
+</div>
+
+<div class="adiv">— A —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Alphabetic Information<span class="aka">3-letter agency data release · gov-sourced disclosure hand-tipping</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span></div>
+</div>
+<div>
+  <div class="edef">There was a podcast with a director of one of the agencies saying whatever about data coming out — that 3-letter agencies have official data. Gov't tied / sourced / documented release / official statement — to most, if not all, a level of hand-tipping as to validity of data, or not. Leaving dis, mis, and Mal information aside for here.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Anti-Gravity Diode<span class="aka">Natural or synthetic anti-gravity monopole manipulation · UFO lift</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Either natural or synthetic manipulation of anti-gravity part of the monopoles. Conditional space of engineered mass to volumetric boundary conditional variance. Singular node of time-space entangled (compressed) tickle. Lift mechanism to UFO — ideal example.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Anti-gravity as an engineered diode function has no mainstream experimental validation.</div>
+</div>
+</div>
+
+<div class="adiv">— C —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Cosmic Seven, The<span class="aka">Seven Cosmic Planes · Physical, Astral, Mental, Buddic, Atmic, Monadic, Logoic</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Plane_(esotericism)" target="_blank">↗ Wikipedia: Esoteric Planes</a></div>
+</div>
+<div>
+  <div class="edef">Aka The Seven Cosmic Planes. Being Physical, Astral, Mental, Buddic, Atmic, Monadic, and Logoic. Progressively denser (information density) realms of being — with maximum synergy and vibrationally aligned with all being the epitome of path.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The seven cosmic planes model is esoteric tradition, absent from mainstream academic frameworks.</div>
+</div>
+</div>
+
+<div class="adiv">— H —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Higher Beings of Fractal Consciousness<span class="aka">Angels · guides · plasma intelligence · Gaia · source</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Some say ourselves in thicker more informed data realms. Some energetic awareness around us guiding and/or steering energy for the universe to keep evolving and learning. Angels, guides, spirit, Gaia, plasma intelligence, source — there are very numerous and varied amounts of this over years and cultures.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — By definition outside current scientific frameworks, though resonant with morphic field and panpsychist research.</div>
+</div>
+</div>
+
+<div class="adiv">— K —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Kick Rocks<span class="aka">🌿 Evanese · disengage and move onward</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bev">🌿 EVANESE</span></div>
+</div>
+<div>
+  <div class="edef">As in: I'm taking my soccer ball and going home to play ball with that rock instead. To disengage and move onward. Polite way of saying not interested whatsoever.</div>
+</div>
+</div>
+
+<div class="adiv">— L —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Linking Rooms<span class="aka">Liminal infinite hallway · varied portals · time authority access</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Liminal style — infinite hallway of varied portals, typically uniform looking. Sir D is the reference point on this. Very real / 'distant been there' vibe — have the knowing these are real. Also would wager this would be necessary for the time authority to function in individual physicality.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No mainstream framework. Adjacent to liminal space theory and astral projection research.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Loafzilla<span class="aka">🌿 Evanese · mighty and fearful amounts of slack</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bev">🌿 EVANESE</span></div>
+</div>
+<div>
+  <div class="edef">To plop / and or potato out. Mighty and fearful amounts of slack. To stomp about spitting fire but in effect not accomplishing anything in any direction. Not to be confused with Spacing Out or Simply Vegging. Additionally: term for a pile of leftover joints or roaches from medicinal smoke leavins'.</div>
+</div>
+</div>
+
+<div class="adiv">— M —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Macro-PK<span class="aka">!+! Macrokinetics · XL scale psychokinesis · spoon bending</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Psychokinesis" target="_blank">↗ Wikipedia: Psychokinesis</a></div>
+</div>
+<div>
+  <div class="edef">XL effect of the PK twins of abilities. Larger-in-scale movement or force on object from a distance. Effects must be able to be seen with the naked eye to qualify as macro (but would also most likely register on micro scale). Bending spoons is one example.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No replicable mainstream experimental validation. Actively studied in fringe parapsychology.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Micro-PK<span class="aka">+!+ Psychokinetics · sensor-detected subtle force from distance</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Psychokinesis" target="_blank">↗ Wikipedia: Psychokinesis</a></div>
+</div>
+<div>
+  <div class="edef">Smaller in scale paranormal movement or force on an object from a distance. Not visible with naked eye detection methods typically — requiring data analysis or sensors or an algorithm to observe said force being exerted. Little brother of the duality of PK twin abilities.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Princeton PEAR lab studied this extensively. Not accepted in mainstream physics.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Mount Saint Bogart<span class="aka">🌿 Evanese · long-winded over-explaining · Humphry Bogart's long goodbye</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bev">🌿 EVANESE</span></div>
+</div>
+<div>
+  <div class="edef">Originally in reference to Humphry Bogart's long goodbye. Term for being long-winded and/or over-explaining — extended and tedious detail for lengthy and extreme amounts of time. Ex: 'I don't want to climb Mount Saint Bogart, but the history of that actually goes back centuries, starting with…'</div>
+</div>
+</div>
+
+<div class="adiv">— N —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Ning Li &amp; AC Gravity LLC<span class="aka">% Rest in Power — massive props and respect</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Ning_Li_(physicist)" target="_blank">↗ Wikipedia: Ning Li</a></div>
+</div>
+<div>
+  <div class="edef">% Rest in Power: Ning Li &amp; AC gravity LLC — massive props and respect. Tribute note embedded in the original Phlossary. Ning Li was a physicist whose work on AC-induced gravity effects (utilizing Lienard-Wiechert retarded potentials) was cut short. Her work represents one of the great unfinished threads of alternative gravitational research.</div>
+</div>
+</div>
+
+<div class="adiv">— P —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Pan-Bio-Psychism<span class="aka">Pre-set bio layer for life · conscious ecosystem · interpretive</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Maybe wrong here / all interpretive — but would be the pre-set bio layer for life to arise from (physical matter of some sort). A life form in which other life forms come into existence through. Pan being a functional in a source context. Bio being the distinction from the related term Pan-Proto-Psychism — where an ecosystem or environment is actively aware / consciously participating in creating life.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No mainstream academic framework. Closest touchpoints: panpsychism (Chalmers), morphic fields (Sheldrake).</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Pocket Dimension<span class="aka">Bubbled-off spacetime · aetheric zipper access · wormhole vault</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Small separate, bubbled-off area of spacetime located outside linear spacetime — somewhere or somewhen in timespace. Access via aetheric zipper (localized temporal access node) or wormhole door type idea. Secret vault area in astral (compressible superfluid), that can be gotten to / constructed from here in meat-suit land. Snell's Law maybe a way to explain this perceptually — in that time would be the refractive index.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — No mainstream physics equivalent. Adjacent to Alcubierre drive / wormhole theory but significantly further out.</div>
+</div>
+</div>
+
+<div class="adiv">— R —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Radiestesia<span class="aka">Dowsing · Raysiesthesia · naturally occurring radar · pendulum</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Dowsing" target="_blank">↗ Wikipedia: Dowsing</a></div>
+</div>
+<div>
+  <div class="edef">From pendulum to dowsing rods — a form of naturally occurring radar. Tuned to a number of frequency types from resource location to information and/or truth detection. Personally tried the pendulum in past (and have one still) with solid hit rate / accuracy. Believe a form of Aether flows through the biofield naturally — then becomes aimed and/or the human body gets used by aetheric energy.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Dowsing has been repeatedly tested in controlled conditions without positive results in mainstream science.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Romanian Sphinx<span class="aka">Bucegi Mountains Sphinx · 45.4083°N 47.03°E · ancient tech complex</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+</div>
+<div>
+  <div class="edef">Aka Bucegi Mountains Sphinx. Alleged to be natural formation of rock — altitude 2216 meters — within the Babele complex (re: Tower of Babel?). Allegedly barriered off / resonant biofield bypass security system from previous civilization — holo tech to plasma energy to boost in natural ability labs all in-house functional and in use. Leaked Romanian intel seems to indicate a theatre of some sort and 2 opposing shafts — both at 26° angles, same as Egypt.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — The claims regarding underground complexes and ancient tech at Bucegi are not verified by any mainstream archaeological or geological source.</div>
+</div>
+</div>
+
+<div class="adiv">— S —</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Seven Sages<span class="aka">&lt;-&gt; Greek wise men · possibly visitors · circa 387 B.C.</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Seven_Sages_of_Greece" target="_blank">↗ Wikipedia: Seven Sages of Greece</a></div>
+</div>
+<div>
+  <div class="edef">This century reportedly a mosaic is a depiction of the Greek wise men. Maybe visitors — ultra-advanced group, perhaps Merlin-grade magicians of lore. Circa 387 B.C. Cross-aligns to number of orally passed-down stories of 7 angels or holy men or shaman.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Simply Vegging<span class="aka">🌿 Evanese · meditative chill · state of readiness in wait</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bev">🌿 EVANESE</span></div>
+</div>
+<div>
+  <div class="edef">Meditative state of simply chilling out. Not to be confused with Spacing Out or Loafzilla. State of readiness, but in wait / planning with rest.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Spacing Out<span class="aka">🌿 Evanese · consciousness into non-physical · astral free-range</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bev">🌿 EVANESE</span></div>
+</div>
+<div>
+  <div class="edef">Complete immersion of consciousness into the non-physical. Not to be confused with Loafzilla (loafing). Astral free-range on zen mode — let the universe explore itself via internal lens.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Subtle Body<span class="aka">Quasi-material trifecta · mental, spiritual, emotional · aetheric body</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span><span class="badge bti">🔮 TERRA INCOGNITA</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Subtle_body" target="_blank">↗ Wikipedia: Subtle Body</a></div>
+</div>
+<div>
+  <div class="edef">[Quasi] Material trifecta of mental, spiritual, and emotional states. An ancient method of contextualizing the aetheric body or soul energy. Many older traditions / religious structures reference this strict harmony of 3 origins of energy — key aspect being the superposition of reality to non-physical, 3-circle system of astral workings. Maybe resonant lock tuner with imprint / overlay / download flavor source node.</div>
+  <div class="tibanner">🔮 TERRA INCOGNITA — Ancient cross-cultural concept with no mainstream scientific validation, though researched in fringe biofield and consciousness studies.</div>
+</div>
+</div>
+
+<div class="entry">
+<div>
+  <div class="ename">Suite Vulgate du Merlin<span class="aka">Suite Vulgate de Merlin · Arthurian Vulgate Cycle · found 2019</span></div>
+  <div class="ebadges"><span class="badge b3">✦ T3</span></div>
+  <div class="elinks"><a href="https://en.wikipedia.org/wiki/Vulgate_Cycle" target="_blank">↗ Wikipedia: Vulgate Cycle</a></div>
+</div>
+<div>
+  <div class="edef">A part of the Arthurian Vulgate Cycle. Origin story of Lancelot and coronation of Arthur with Merlin as the focal point — interwoven fabric of historically known figures. Interestingly referred to in a line of Merlins, but not in depth with reference to this manuscript, which was found in 2019 in Cambridge amongst other scrolls containing property records back to the 16th century.</div>
+</div>
+</div>
+
+</div><!-- /grid T3 -->
+</div><!-- /tsec T3 -->
+
+<div style="text-align:center;padding:40px;color:#445;font-size:.85em;border-top:1px solid #1a1a35;margin-top:40px;">
+  Phlossary Phourth Edition — MVRP Indexed Build · ~155 Entries · Written in Evanese<br>
+  Right off the rip, gotta say thank you to everyone so far in my life — and I would never tell anyone what to believe.<br><br>
+  <span style="color:#334;">% Rest in Power: Tom Bearden · Ning Li · AC Gravity LLC</span>
+</div>
+
+</body></html>
